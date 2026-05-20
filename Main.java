@@ -1,5 +1,5 @@
-import src.Exercise01;
-import src.Exercise02;
+import src.*;
+
 import java.util.Scanner;
 
 public class Main {
@@ -27,8 +27,11 @@ public class Main {
 
 
         //Exercicios
-        Exercise01.executar();
-        Exercise02.executar();
+        //Exercise01.executar();
+        //Exercise02.executar();
+        //Exercise03.executar();
+        //Exercise04.executar();
+        Exercise06.executar();
         
         sc.close();
     }

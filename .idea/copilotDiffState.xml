@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="/Exercise01 (snapshot).java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="/Exercise01 (snapshot).java" />
+              <option name="originalContent" value="package src;&#10;&#10;import java.util.Scanner;&#10;&#10;public class Exercise01 {&#10;&#10;    public static void executar() {&#10;        Scanner sc = new Scanner(System.in);&#10;        int a = sc.nextInt();&#10;        int b = sc.nextInt();&#10;        int c = a + b;&#10;        System.out.println(&quot;SOMA = &quot; + c);&#10;        sc.close();&#10;    }&#10;}&#10;" />
+              <option name="updatedContent" value="package src;&#10;&#10;import java.util.Scanner;&#10;&#10;public class Exercise01 {&#10;&#10;    public static void executar() {&#10;        Scanner sc = new Scanner(System.in);&#10;        int a = sc.nextInt();&#10;        int b = sc.nextInt();&#10;        int c = a + b;&#10;        System.out.println(&quot;SOMA = &quot; + c);&#10;    }&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="/Exercise02 (snapshot).java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="/Exercise02 (snapshot).java" />
+              <option name="originalContent" value="package src;&#10;&#10;import java.util.Locale;&#10;import java.util.Scanner;&#10;&#10;public class Exercise02 {&#10;    public static void executar() {&#10;        Locale.setDefault(Locale.US);&#10;        Scanner sc = new Scanner(System.in);&#10;        double R, A, pi = 3.14159;&#10;        R = sc.nextDouble();&#10;        A = pi * R * R;&#10;        System.out.printf(&quot;A=%.4f%n&quot;, A);&#10;        sc.close();&#10;    }&#10;}&#10;" />
+              <option name="updatedContent" value="package src;&#10;&#10;import java.util.Locale;&#10;import java.util.Scanner;&#10;&#10;public class Exercise02 {&#10;    public static void executar() {&#10;        Locale.setDefault(Locale.US);&#10;        Scanner sc = new Scanner(System.in);&#10;        double R, A, pi = 3.14159;&#10;        R = sc.nextDouble();&#10;        A = pi * R * R;&#10;        System.out.printf(&quot;A=%.4f%n&quot;, A);&#10;    }&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="/Main (snapshot).java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="/Main (snapshot).java" />
+              <option name="originalContent" value="import src.Exercise01;&#10;import src.Exercise02;&#10;import java.util.Scanner;&#10;&#10;public class Main {&#10;    public static void main(String[] args) {&#10;        Scanner sc = new Scanner(System.in);&#10;//        String product1 = &quot;Computer&quot;;&#10;//        String product2 = &quot;Office desk&quot;;&#10;//&#10;//        int age = 30;&#10;//        int code = 5290;&#10;//        char gender = 'F';&#10;//&#10;//        double price1 = 2100.0;&#10;//        double price2 = 650.0;&#10;//        double measure = 53.234567;&#10;//&#10;//        IO.println(&quot;Products:&quot;);&#10;//        System.out.printf(&quot;%s, which price is $ %.2f %n&quot;, product1, price1);&#10;//        System.out.printf(&quot;%s, which proice is $ %.2f %n%n&quot;,product2, price2);&#10;//        System.out.printf(&quot;Record: %d years old, code %d and gender: %s %n%n&quot;,age, code, gender);&#10;//        System.out.printf(&quot;Measure with eight decimal places: %.8f %n&quot;, measure);&#10;//        System.out.printf (&quot;Rouded (three decimal places): %.3f %n&quot;, measure);&#10;//        Locale.setDefault(Locale.US);&#10;//        System.out.printf (&quot;US decimal point: %.3f %n&quot;, measure);&#10;&#10;&#10;        //Exercicios&#10;        Exercise01.executar();&#10;        Exercise02.executar();&#10;&#10;    }&#10;}&#10;" />
+              <option name="updatedContent" value="import src.Exercise01;&#10;import src.Exercise02;&#10;import java.util.Scanner;&#10;&#10;public class Main {&#10;    public static void main(String[] args) {&#10;        Scanner sc = new Scanner(System.in);&#10;//        String product1 = &quot;Computer&quot;;&#10;//        String product2 = &quot;Office desk&quot;;&#10;//&#10;//        int age = 30;&#10;//        int code = 5290;&#10;//        char gender = 'F';&#10;//&#10;//        double price1 = 2100.0;&#10;//        double price2 = 650.0;&#10;//        double measure = 53.234567;&#10;//&#10;//        IO.println(&quot;Products:&quot;);&#10;//        System.out.printf(&quot;%s, which price is $ %.2f %n&quot;, product1, price1);&#10;//        System.out.printf(&quot;%s, which proice is $ %.2f %n%n&quot;,product2, price2);&#10;//        System.out.printf(&quot;Record: %d years old, code %d and gender: %s %n%n&quot;,age, code, gender);&#10;//        System.out.printf(&quot;Measure with eight decimal places: %.8f %n&quot;, measure);&#10;//        System.out.printf (&quot;Rouded (three decimal places): %.3f %n&quot;, measure);&#10;//        Locale.setDefault(Locale.US);&#10;//        System.out.printf (&quot;US decimal point: %.3f %n&quot;, measure);&#10;&#10;&#10;        //Exercicios&#10;        Exercise01.executar();&#10;        Exercise02.executar();&#10;        &#10;        sc.close();&#10;    }&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
